@@ -1,8 +1,8 @@
-# Repository del progetto di PMO per la s. autunnale 2023/24
+# Pacman Clone (Java) ᗧ • • •
 
 ## Autori
-- **Christian Giaconi** - 314045
-- **Giacomo Rossi** - 314671
+- **Christian Giaconi** - [GitHub](https://github.com/dolphInformatic37)
+- **Giacomo Rossi** - [GitHub](https://github.com/flyingEgg)
 
 ## Funzionalità Principali
 
@@ -15,17 +15,17 @@
 ## Requisiti
 
 - **Java 8** o superiore
-- IDE come **Visual studio code** o **IntelliJ IDEA** (opzionale)
+- (opzionale) IDE quali **Visual studio code**, **IntelliJ IDEA**, **Eclipse** etc.
 
 ## Guida all'Installazione
 
 1. **Clonare il repository**:
     ```bash
-    git clone https://github.com/flyingEgg/PacMan_PMO-S.autunnale-2023-24.git
+    git clone https://github.com/flyingEgg/Java-Pacman-MVC.git
     ```
 2. **Navigare nella directory del progetto**:
     ```bash
-    cd PacMan_PMO-S.autunnale-2023-24
+    cd Java-Pacman-MVC
     ```
 3. **Compilare il progetto**:
    Se si sta utilizzando un IDE, importare semplicemente il progetto e compilarlo. Se si usa la riga di comando:
