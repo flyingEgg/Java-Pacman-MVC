@@ -44,3 +44,7 @@
 Una volta avviata l'applicazione, utilizzare le frecce direzionali per muovere Pac-Man nel labirinto.
 Cercare di mangiare tutte le palline per completare il livello.
 Evitare i fantasmi, a meno che non si abbia mangiato un power-up, che permetterà di mangiarli temporaneamente.
+
+## Schermata di Gioco
+
+![Screenshot di esempio](screenshots/pacman-screenshot.png)
